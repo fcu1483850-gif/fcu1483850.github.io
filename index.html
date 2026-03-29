@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>五子棋遊戲</title>
+  <meta name="description" content="一款簡潔好玩的雙人五子棋遊戲，先連成五子者獲勝！" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="site-header">
+      <h1>♟ 五子棋</h1>
+      <p class="subtitle">雙人對弈 · 先連五子者勝</p>
+    </header>
+
+    <!-- How to play -->
+    <section class="rules-card">
+      <h2>玩法說明</h2>
+      <ul>
+        <li>黑方先下，雙方輪流在棋盤格線交叉點落子。</li>
+        <li>任一方在橫、直、斜方向連成 <strong>五子</strong> 即獲勝。</li>
+        <li>棋盤填滿且無人勝出則為平局。</li>
+      </ul>
+    </section>
+
+    <!-- Status bar -->
+    <div class="status-bar" id="statusBar">
+      <span class="stone-indicator" id="currentStoneIndicator"></span>
+      <span id="statusText">黑方落子中…</span>
+    </div>
+
+    <!-- Board container -->
+    <main class="board-wrapper">
+      <div class="board" id="board"></div>
+    </main>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="btn-restart" id="restartBtn">↺ 重新開始</button>
+    </div>
+
+    <!-- Win overlay -->
+    <div class="overlay" id="overlay" aria-hidden="true">
+      <div class="overlay-box">
+        <div class="overlay-icon" id="overlayIcon"></div>
+        <p class="overlay-msg" id="overlayMsg"></p>
+        <button class="btn-restart" id="overlayRestartBtn">↺ 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
